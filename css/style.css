@@ -1,5 +1,3 @@
-
-
 body {
     background-color: #21171d;
     color: #f5eeee;
@@ -7,9 +5,6 @@ body {
     text-align: center;
 }
 
-
-
-/* Ana başlık */
 h1 {
     color: #c94b5b;
     font-size: 50px;
@@ -19,7 +14,6 @@ h1 {
     border-bottom: 2px solid #c94b5b;
 }
 
-/* Paragraflar */
 p {
     color: #d6c9ce;
     font-size: 18px;
@@ -34,8 +28,6 @@ p {
     border-radius: 8px;
 }
 
-
-/* Üst menü */
 header {
     display: flex;
     justify-content: space-between;
@@ -45,14 +37,12 @@ header {
     border-bottom: 1px solid #56303e;
 }
 
-/* Logo */
 .logo {
     color: #c94b5b;
     font-size: 26px;
     font-weight: bold;
 }
 
-/* Navigasyon bağlantıları */
 nav {
     display: flex;
     gap: 45px;
@@ -64,7 +54,6 @@ nav a {
     font-size: 16px;
 }
 
-/* Ana tanıtım alanı */
 .hero {
     display: flex;
     align-items: center;
@@ -74,13 +63,11 @@ nav a {
     padding: 60px 50px;
 }
 
-/* Sol taraftaki yazılar */
 .hero-text {
     flex: 1;
     text-align: left;
 }
 
-/* Hero başlığı */
 .hero-text h1 {
     color: #c94b5b;
     font-size: 42px;
@@ -88,7 +75,6 @@ nav a {
     padding: 0;
 }
 
-/* Hero paragrafları */
 .hero-text p {
     color: #d6c9ce;
     background-color: transparent;
@@ -97,7 +83,6 @@ nav a {
     margin: 15px 0;
 }
 
-/* Sağ taraftaki görsel */
 .hero-art {
     flex: 1;
     text-align: center;
@@ -110,7 +95,6 @@ nav a {
     object-fit: contain;
 }
 
-/* Tanıtım butonu */
 .hero-button {
     display: inline-block;
     background-color: #a83e55;
@@ -124,7 +108,6 @@ nav a {
     transition: background-color 0.3s;
 }
 
-/* Fare butonun üzerine geldiğinde */
 .hero-button:hover {
     background-color: #d0526b;
 }
@@ -159,32 +142,27 @@ nav a {
 }
 }
 
-/* Oyun dünyası bölümü */
 .world-section {
     padding: 60px 50px;
     text-align: center;
 }
 
-/* Bölüm başlığı */
 .world-section h2 {
     color: #c94b5b;
     font-size: 36px;
 }
 
-/* Açıklama */
 .section-description {
     color: #d6c9ce;
     margin-bottom: 40px;
 }
 
-/* Kartların yerleşimi */
 .world-container {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 40px;
 }
 
-/* Kart tasarımı */
 .world-card {
     background-color: #38232e;
     border: 1px solid #56303e;
@@ -195,20 +173,17 @@ nav a {
     transition: transform 0.3s;
 }
 
-/* Kart görselleri */
 .world-card img {
     width: 100%;
     height: 200px;
     object-fit: cover;
 }
 
-/* Kart başlıkları */
 .world-card h3 {
     color: #c94b5b;
     padding: 20px 20px;
 }
 
-/* Kart açıklamaları */
 .world-card p {
     color: #d6c9ce;
     background: none;
@@ -217,12 +192,10 @@ nav a {
     margin: 0;
 }
 
-/* Kart üzerine gelindiğinde */
 .world-card:hover {
     transform: translateY(-12px);
 }
 
-/* Mobil uyumluluk */
 @media (max-width: 800px) {
     .world-container {
         grid-template-columns: 1fr;
