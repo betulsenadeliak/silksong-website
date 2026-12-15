@@ -1,0 +1,379 @@
+
+
+body {
+    background-color: #21171d;
+    color: #f5eeee;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+
+
+/* Ana başlık */
+h1 {
+    color: #c94b5b;
+    font-size: 50px;
+
+    margin-bottom: 30px;
+    padding: 20px;
+    border-bottom: 2px solid #c94b5b;
+}
+
+/* Paragraflar */
+p {
+    color: #d6c9ce;
+    font-size: 18px;
+
+    margin: 20px;
+    padding: 10px;
+}
+
+p {
+    background-color: #38232e;
+    border: 1px solid #c94b5b;
+    border-radius: 8px;
+}
+
+
+/* Üst menü */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 30px 60px;
+    border-bottom: 1px solid #56303e;
+}
+
+/* Logo */
+.logo {
+    color: #c94b5b;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+/* Navigasyon bağlantıları */
+nav {
+    display: flex;
+    gap: 45px;
+}
+
+nav a {
+    color: #f5eeee;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+/* Ana tanıtım alanı */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 40px;
+
+    padding: 60px 50px;
+}
+
+/* Sol taraftaki yazılar */
+.hero-text {
+    flex: 1;
+    text-align: left;
+}
+
+/* Hero başlığı */
+.hero-text h1 {
+    color: #c94b5b;
+    font-size: 42px;
+    border-bottom: none;
+    padding: 0;
+}
+
+/* Hero paragrafları */
+.hero-text p {
+    color: #d6c9ce;
+    background-color: transparent;
+    border: none;
+    padding: 0;
+    margin: 15px 0;
+}
+
+/* Sağ taraftaki görsel */
+.hero-art {
+    flex: 1;
+    text-align: center;
+}
+
+.hero-art img {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Tanıtım butonu */
+.hero-button {
+    display: inline-block;
+    background-color: #a83e55;
+    color: white;
+    text-decoration: none;
+
+    padding: 14px 25px;
+    border-radius: 5px;
+    margin-top: 15px;
+
+    transition: background-color 0.3s;
+}
+
+/* Fare butonun üzerine geldiğinde */
+.hero-button:hover {
+    background-color: #d0526b;
+}
+@media (max-width: 700px) {
+
+    .hero {
+        flex-direction: column;
+        padding: 30px 20px;
+    }
+
+    .hero-text {
+        text-align: center;
+    }
+
+    .hero-text h1 {
+        font-size: 32px;
+    }
+header {
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+}
+
+nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+}
+
+nav a {
+    font-size: 14px;
+}
+}
+
+/* Oyun dünyası bölümü */
+.world-section {
+    padding: 60px 50px;
+    text-align: center;
+}
+
+/* Bölüm başlığı */
+.world-section h2 {
+    color: #c94b5b;
+    font-size: 36px;
+}
+
+/* Açıklama */
+.section-description {
+    color: #d6c9ce;
+    margin-bottom: 40px;
+}
+
+/* Kartların yerleşimi */
+.world-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+/* Kart tasarımı */
+.world-card {
+    background-color: #38232e;
+    border: 1px solid #56303e;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: left;
+
+    transition: transform 0.3s;
+}
+
+/* Kart görselleri */
+.world-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Kart başlıkları */
+.world-card h3 {
+    color: #c94b5b;
+    padding: 20px 20px;
+}
+
+/* Kart açıklamaları */
+.world-card p {
+    color: #d6c9ce;
+    background: none;
+    border: none;
+    padding: 0 20px 20px;
+    margin: 0;
+}
+
+/* Kart üzerine gelindiğinde */
+.world-card:hover {
+    transform: translateY(-12px);
+}
+
+/* Mobil uyumluluk */
+@media (max-width: 800px) {
+    .world-container {
+        grid-template-columns: 1fr;
+    }
+
+    .world-section {
+        padding: 40px 20px;
+    }
+}
+
+.world-intro {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: #38232e;
+    border-bottom: 1px solid #56303e;
+}
+
+.world-intro h1 {
+    color: #c94b5b;
+    font-size: 42px;
+    border: none;
+    padding: 0;
+}
+
+.world-intro p {
+    color: #d6c9ce;
+    background: none;
+    border: none;
+    padding: 0;
+    max-width: 650px;
+    margin: 20px auto;
+}
+
+.world-details {
+    padding: 60px 50px;
+    text-align: center;
+}
+
+.world-details h2 {
+    color: #c94b5b;
+    font-size: 34px;
+    margin-bottom: 40px;
+}
+
+.details-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.details-card {
+    background-color: #38232e;
+    border: 1px solid #56303e;
+    border-radius: 10px;
+    padding: 30px 20px;
+    transition: transform 0.3s;
+}
+
+.details-card h3 {
+    color: #c94b5b;
+}
+
+.details-card p {
+    color: #d6c9ce;
+    background: none;
+    border: none;
+    padding: 0;
+}
+
+.details-card:hover {
+    transform: translateY(-8px);
+}
+
+@media (max-width: 800px) {
+    .details-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+.contact-section {
+    max-width: 700px;
+    margin: 60px auto;
+    padding: 40px;
+    background-color: #38232e;
+    border: 1px solid #56303e;
+    border-radius: 12px;
+}
+
+.contact-section h1 {
+    color: #c94b5b;
+    text-align: center;
+    border: none;
+    padding: 0;
+}
+
+.contact-section > p {
+    color: #d6c9ce;
+    text-align: center;
+    background: none;
+    border: none;
+    padding: 0;
+    margin-bottom: 35px;
+}
+
+.contact-section form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contact-section label {
+    color: #f5eeee;
+    font-weight: bold;
+}
+
+.contact-section input,
+.contact-section textarea {
+    padding: 12px;
+    background-color: #21171d;
+    border: 1px solid #56303e;
+    border-radius: 5px;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+.contact-section textarea {
+    resize: vertical;
+}
+
+.contact-section button {
+    background-color: #a83e55;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.contact-section button:hover {
+    background-color: #d0526b;
+}
+
+@media (max-width: 600px) {
+    .contact-section {
+        margin: 30px 15px;
+        padding: 25px;
+    }
+}
+.contact-section button:hover {
+    background-color: #d0526b;
+}
