@@ -29,3 +29,7 @@ Proje, başlangıç ​​seviyesinde bir web geliştirme çalışması olarak H
 - `iletisim.html` – İletişim sayfası
 - `css/style.css` – Stil dosyası
 - `images/` – Web sitesi görselleri
+
+## Geliştirici
+
+Betül Sena Deliak
