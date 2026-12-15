@@ -1,36 +1,31 @@
+# SILKSONG – Bir Pharloom Macerası
 
-# SILKSONG – A Journey Through Pharloom
+Hollow Knight: Silksong oyunundan esinlenerek yapılmış bir web sitesi.
 
-A fan-made website inspired by Hollow Knight: Silksong.
+## Proje Hakkında
 
-## About the Project
+Bu web sitesi, Pharloom dünyasını tanıtıyor ve Hornet'in yolculuğunu konu alıyor.
 
-This website introduces the mysterious world of Pharloom and follows the journey of Hornet.
+Proje, başlangıç ​​seviyesinde bir web geliştirme çalışması olarak HTML5 ve CSS3 kullanılarak oluşturulmuştur.
 
-The project was created using HTML5 and CSS3 as a beginner web development project.
+## Sayfalar
 
-## Pages
+- **Ana Sayfa:** Hollow Knight: Silksong'a giriş.
+- **Pharloom Dünyası:** Oyunun gizemli dünyası hakkında bilgiler.
+- **İletişim:** Ziyaretçiler için bir iletişim formu.
 
-- **Home Page:** Introduction to Hollow Knight: Silksong.
-- **World of Pharloom:** Information about the game's mysterious world.
-- **Contact:** A contact form for visitors.
-
-## Technologies Used
+## Kullanılan Teknolojiler
 
 - HTML5
 - CSS3
 - Flexbox
 - CSS Grid
-- Responsive Design
+- Duyarlı Tasarım (Responsive Design)
 
-## Project Structure
+## Proje Yapısı
 
-- `index.html` – Home page
-- `dunya.html` – World page
-- `iletisim.html` – Contact page
-- `css/style.css` – Stylesheet
-- `images/` – Website images
-
-## Note
-
-This is an unofficial fan-made project. It is not affiliated with or endorsed by Team Cherry.
+- `index.html` – Ana sayfa
+- `dunya.html` – Dünya sayfası
+- `iletisim.html` – İletişim sayfası
+- `css/style.css` – Stil dosyası
+- `images/` – Web sitesi görselleri
