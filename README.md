@@ -1,18 +1,18 @@
 # SILKSONG – Bir Pharloom Macerası
 
-Hollow Knight: Silksong oyunundan esinlenerek yapılmış bir web sitesi.
+Hollow Knight: Silksong oyununu tanıtmak için hazırladığım web sitesi.
 
 ## Proje Hakkında
 
-Bu web sitesi, Pharloom dünyasını tanıtıyor ve Hornet'in yolculuğunu konu alıyor.
+Bu projede, Hollow Knight: Silksong'un geçtiği Pharloom dünyasını ve Hornet'in macerasını anlatan bir web sitesi oluşturdum.
 
-Proje, başlangıç ​​seviyesinde bir web geliştirme çalışması olarak HTML5 ve CSS3 kullanılarak oluşturulmuştur.
+Siteyi HTML5 ve CSS3 kullanarak geliştirdim. Çalışma sırasında HTML ve CSS konularında öğrendiklerimi uygulamaya çalıştım.
 
 ## Sayfalar
 
-- **Ana Sayfa:** Hollow Knight: Silksong'a giriş.
-- **Pharloom Dünyası:** Oyunun gizemli dünyası hakkında bilgiler.
-- **İletişim:** Ziyaretçiler için bir iletişim formu.
+- **Ana Sayfa:** Oyun hakkında genel bilgiler.
+- **Pharloom Dünyası:** Oyunun dünyası ve atmosferi hakkında bilgiler.
+- **İletişim:** İletişim formunun bulunduğu sayfa.
 
 ## Kullanılan Teknolojiler
 
@@ -20,16 +20,22 @@ Proje, başlangıç ​​seviyesinde bir web geliştirme çalışması olarak H
 - CSS3
 - Flexbox
 - CSS Grid
-- Duyarlı Tasarım (Responsive Design)
+- Responsive Design (Duyarlı Tasarım)
 
 ## Proje Yapısı
 
 - `index.html` – Ana sayfa
-- `dunya.html` – Dünya sayfası
+- `dunya.html` – Pharloom dünyası sayfası
 - `iletisim.html` – İletişim sayfası
-- `css/style.css` – Stil dosyası
-- `images/` – Web sitesi görselleri
+- `css/style.css` – CSS dosyası
+- `images/` – Görsellerin bulunduğu klasör
 
 ## Geliştirici
 
 Betül Sena Deliak
+
+---
+
+## Hocama Not
+
+GitHub Contributors bölümünde görünen diğer hesap da bana aittir. Projeyi ilk oluşturduğum sırada bilgisayarımda farklı GitHub hesabımla oturum açık olduğu için ilk commit bu hesap üzerinden yapılmıştır. Daha sonraki commit'lerimi kendi doğru hesabımla gerçekleştirdim. Bilginize sunarım.
