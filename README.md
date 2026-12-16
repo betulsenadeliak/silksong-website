@@ -25,7 +25,7 @@ Siteyi HTML5 ve CSS3 kullanarak geliştirdim. Çalışma sırasında HTML ve CSS
 ## Proje Yapısı
 
 - `index.html` – Ana sayfa
-- `dunya.html` – Pharloom dünyası sayfası
+- `dunya.html` – Oyun dünyası sayfası
 - `iletisim.html` – İletişim sayfası
 - `css/style.css` – CSS dosyası
 - `images/` – Görsellerin bulunduğu klasör
